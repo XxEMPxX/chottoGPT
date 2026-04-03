@@ -1,0 +1,12 @@
+# chottoGPT v1-distil
+
+学生が作った日本語専用の AI チャットアプリです。  
+Streamlit と Ollama（LLaMA 系モデル）を使って動作します。
+
+#  セットアップ方法（Mac / Linux）
+
+ 1. フォルダに移動
+ターミナルで chottoGPT フォルダに移動してください。
+
+```bash
+cd ~/Downloads/chottoGPT/v1-distil
